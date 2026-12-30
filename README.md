@@ -31,3 +31,5 @@ docker run -d -p 8080:80 --name devops-app devops-web-app:1.0
 
 Check:
 docker ps
+
+GitHub Actions CI test
